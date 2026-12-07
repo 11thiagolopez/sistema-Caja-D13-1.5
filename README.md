@@ -86,15 +86,19 @@ sistema-Caja-D13-1.5/
 
 ## Tecnologías
 
-**Backend**: Java · Spring Boot 3 (Web, Data JPA, Security, Validation) · PostgreSQL/Hibernate ·
-JWT (jjwt) · BouncyCastle (firma AFIP) · openhtmltopdf + PDFBox (PDFs) · ZXing/jsbarcode (códigos
-de barra) · JUnit 5 + Mockito + H2 · Maven.
+**Backend**: Java 21 · Spring Boot 3.3.4 (Web, Data JPA, Security, Validation) · PostgreSQL/Hibernate ·
+JWT (jjwt) · BouncyCastle (firma AFIP) · openhtmltopdf + PDFBox (PDFs) · `ZXing (QR fiscal de ARCA)`.
+ · JUnit 5 + Mockito + H2 · Maven.
+ `AWS SDK S3`.
+
 
 **Frontend**: React 19 + TypeScript + Vite · React Router · Chart.js · PWA (manifest + service
-worker) + Web Push · oxlint.
+worker) + Web Push · oxlint - `jsbarcode (etiquetas Code128)`.
+
 
 **Infraestructura**: Railway (backend) · Vercel (frontend) · Supabase (PostgreSQL) · AFIP/ARCA
 (WSAA + WSFEv1) · Resend (emails vía API HTTPS) · APIs públicas de cotización del dólar oficial.
+Railway Storage Bucket (videos y audios)
 
 ## Módulos funcionales
 
@@ -114,6 +118,8 @@ worker) + Web Push · oxlint.
 - **Gestión y reportes**: empleados con % de comisión, gastos operativos, balance financiero,
   ventas por marca/día/forma de pago, ranking de productos, comisiones por vendedor — todo con
   gráficos (Chart.js) y filtro global de fechas.
+  **Módulo de trabajos a domicilio**: adjuntos de fotos, videos y audios.
+
 
 ### En desarrollo
 
@@ -166,3 +172,6 @@ ver `backend/src/main/resources/application.properties`) que no se commitean. Pe
 ## Licencia
 
 Proyecto personal. No tiene una licencia abierta — si te interesa reusar algo del código, escribime.
+
+## Requisitos
+JDK 21 o superior compatible.
